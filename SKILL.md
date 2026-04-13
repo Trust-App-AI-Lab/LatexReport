@@ -1,6 +1,6 @@
 ---
 name: latex-report
-description: "A LaTeX skill for NeurIPS-style academic reports. Handles project setup (scaffolding) and content formatting (tables, figures, math, algorithms). Triggers on: LaTeX report, NeurIPS template, report setup, create report, add table, add figure, format report."
+description: "NeurIPS-style LaTeX report scaffolding and formatting."
 author: EnyanDai
 version: 0.1.0
 tags:
